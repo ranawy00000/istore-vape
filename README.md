@@ -1,0 +1,1 @@
+Istore Vape - static store
