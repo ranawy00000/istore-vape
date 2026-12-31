@@ -35,14 +35,19 @@
       "order": 4
     },
     {
+      "id": "egyptian",
+      "name": "ليكويد مصري",
+      "order": 5
+    },
+    {
       "id": "freebase",
       "name": "ليكويد",
-      "order": 5
+      "order": 6
     },
     {
       "id": "accessories",
       "name": "بطاريات",
-      "order": 6
+      "order": 7
     }
   ],
   "products": [
@@ -1034,6 +1039,249 @@
         "url": "https://thevrepublic.com/products/sotto-18650-3000mah-50a-rechargeable-lithium-battery-1-pcs",
         "checked_at": "2026-12-31"
       }
+    },
+    {
+      "id": "vape-station-super-ice-salt",
+      "name": "Vape Station Super Ice SaltNic 30 مل",
+      "brand": "Vape Station",
+      "type": "ليكويد سولت مصري",
+      "description": "ليكويد سولت مصري 30 مل (50VG/50PG) معمول للبود سيستم. نيكوتين 30 أو 50 ملجم. السعر في السوق 225 ج.م لـ 30 ملجم و250 ج.م لـ 50 ملجم.",
+      "price_market": 250.0,
+      "nicotine": "30 / 50 mg",
+      "volume_ml": 30,
+      "options": {
+        "flavors": [
+          "بلو راز",
+          "بلوبيري راسبيري",
+          "مانجو باشن فروت",
+          "بينك ليمونيد",
+          "عنب",
+          "فراولة بطيخ",
+          "كولا",
+          "خوخ بلو راز"
+        ],
+        "sizes": [
+          "30 ml"
+        ],
+        "strengths": [
+          "30 mg",
+          "50 mg"
+        ],
+        "colors": []
+      },
+      "source": {
+        "shop": "puffatstore.com",
+        "url": "https://puffatstore.com/products/vape-station-blue-razz-super-ice-salt-30ml",
+        "checked_at": "2026-12-31"
+      },
+      "puffs": null,
+      "price_final": null,
+      "price_status": "market_draft",
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "category": "egyptian"
+    },
+    {
+      "id": "frisky-alpha-super-freeze-salt",
+      "name": "Frisky Alpha Super Freeze SaltNic 30 مل",
+      "brand": "Frisky",
+      "type": "ليكويد سولت مصري",
+      "description": "ليكويد سولت مصري من Frisky (خط Alpha سوبر فريز)، عبوة 30 مل، نيكوتين 50 ملجم. سعر السوق 250 ج.م.",
+      "price_market": 250.0,
+      "nicotine": "50 mg",
+      "volume_ml": 30,
+      "options": {
+        "flavors": [
+          "أناناس فراولة",
+          "تريبل مانجو",
+          "فراولة بطيخ ريمكس",
+          "عنب ساقع",
+          "بابل جم نعناع"
+        ],
+        "sizes": [
+          "30 ml"
+        ],
+        "strengths": [
+          "50 mg"
+        ],
+        "colors": []
+      },
+      "source": {
+        "shop": "mazajeg.com",
+        "url": "https://mazajeg.com/products/frisky-alpha-super-freeze-triple-mango-saltnic-30ml-liquid",
+        "checked_at": "2026-12-31"
+      },
+      "puffs": null,
+      "price_final": null,
+      "price_status": "market_draft",
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "category": "egyptian"
+    },
+    {
+      "id": "sprinkles-ejuice-60",
+      "name": "Sprinkles E-Juice 60 مل",
+      "brand": "Sprinkles",
+      "type": "ليكويد فريبيس مصري",
+      "description": "ليكويد مصري فريبيس (DL أو MTL) بأحجام 30 و60 مل ونيكوتين من 3 لـ 12 ملجم. سعر السوق من 80 لـ 200 ج.م حسب الحجم والنوع؛ سعر عبوة 60 مل DL هو 150 ج.م.",
+      "price_market": 150.0,
+      "nicotine": "3 – 12 mg",
+      "volume_ml": 60,
+      "options": {
+        "flavors": [
+          "آيس مانجو",
+          "آيس بطيخ",
+          "آيس خوخ",
+          "آيس جوافة",
+          "آيس بينك بانثر"
+        ],
+        "sizes": [
+          "30 ml",
+          "60 ml"
+        ],
+        "strengths": [
+          "3 mg",
+          "6 mg",
+          "9 mg",
+          "12 mg"
+        ],
+        "colors": []
+      },
+      "source": {
+        "shop": "el-clan.com",
+        "url": "https://el-clan.com/products/sprinkles-ice-mango",
+        "checked_at": "2026-12-31"
+      },
+      "puffs": null,
+      "price_final": null,
+      "price_status": "market_draft",
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "category": "egyptian"
+    },
+    {
+      "id": "prestige-ejuice-60",
+      "name": "Prestige E-Juice King Panther 60 مل",
+      "brand": "Prestige",
+      "type": "ليكويد فريبيس مصري",
+      "description": "ليكويد مصري فريبيس من Prestige (خط King Panther - غزل بنات) بأحجام 30 و60 مل ونيكوتين من 3 لـ 18 ملجم. سعر السوق من 130 لـ 260 ج.م حسب الحجم والتركيز؛ عبوة 60 مل DL بـ 180 ج.م.",
+      "price_market": 180.0,
+      "nicotine": "3 – 18 mg",
+      "volume_ml": 60,
+      "options": {
+        "flavors": [
+          "غزل بنات (King Panther)",
+          "تاستي آيس"
+        ],
+        "sizes": [
+          "30 ml",
+          "60 ml"
+        ],
+        "strengths": [
+          "3 mg",
+          "6 mg",
+          "9 mg",
+          "12 mg",
+          "18 mg"
+        ],
+        "colors": []
+      },
+      "source": {
+        "shop": "el-clan.com",
+        "url": "https://el-clan.com/products/prestige-king-panther",
+        "checked_at": "2026-12-31"
+      },
+      "puffs": null,
+      "price_final": null,
+      "price_status": "market_draft",
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "category": "egyptian"
+    },
+    {
+      "id": "my-cloud-ejuice-60",
+      "name": "My Cloud E-Juice 60 مل",
+      "brand": "My Cloud",
+      "type": "ليكويد فريبيس مصري",
+      "description": "ليكويد مصري فريبيس (DL أو MTL) بأحجام 30 و60 مل ونيكوتين من 0 لـ 18 ملجم. سعر السوق من 130 لـ 200 ج.م حسب الحجم والنوع؛ عبوة 60 مل DL بـ 180 ج.م.",
+      "price_market": 180.0,
+      "nicotine": "0 – 18 mg",
+      "volume_ml": 60,
+      "options": {
+        "flavors": [
+          "ليمون آيس",
+          "بطيخ",
+          "سيكرت ميلون",
+          "توباكو بندق فانيلا"
+        ],
+        "sizes": [
+          "30 ml",
+          "60 ml"
+        ],
+        "strengths": [
+          "0 mg",
+          "3 mg",
+          "6 mg",
+          "9 mg",
+          "12 mg",
+          "18 mg"
+        ],
+        "colors": []
+      },
+      "source": {
+        "shop": "el-clan.com",
+        "url": "https://el-clan.com/products/my-cloud-ice-lemon",
+        "checked_at": "2026-12-31"
+      },
+      "puffs": null,
+      "price_final": null,
+      "price_status": "market_draft",
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "category": "egyptian"
+    },
+    {
+      "id": "xo-super-cool-salt-30",
+      "name": "XO Super Cool SaltNic 30 مل",
+      "brand": "XO",
+      "type": "ليكويد سولت مصري",
+      "description": "ليكويد سولت مصري من XO، عبوة 30 مل (وفيه 15 مل) بنيكوتين 30 أو 50 ملجم. سعر السوق 200 ج.م لـ 30 ملجم و220 ج.م لـ 50 ملجم.",
+      "price_market": 200.0,
+      "nicotine": "30 / 50 mg",
+      "volume_ml": 30,
+      "options": {
+        "flavors": [
+          "مانجو بطيخ",
+          "بينا كولادا",
+          "توباكو عين جمل"
+        ],
+        "sizes": [
+          "15 ml",
+          "30 ml"
+        ],
+        "strengths": [
+          "30 mg",
+          "50 mg"
+        ],
+        "colors": []
+      },
+      "source": {
+        "shop": "el-clan.com",
+        "url": "https://el-clan.com/products/xo-super-cool-saltnic-mango-melon",
+        "checked_at": "2026-12-31"
+      },
+      "puffs": null,
+      "price_final": null,
+      "price_status": "market_draft",
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "category": "egyptian"
     }
   ]
 }
