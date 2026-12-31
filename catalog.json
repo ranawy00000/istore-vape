@@ -1,0 +1,1039 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-31",
+  "store": {
+    "name": "Istore Vape",
+    "tagline": "متجر إلكتروني",
+    "phone": "01008805654",
+    "whatsapp": "201008805654",
+    "currency": "EGP",
+    "currency_label": "ج.م",
+    "min_age": 18,
+    "payment": "الدفع عند الاستلام",
+    "notice": "الأسعار تقديرية (سعر سوق) ومحتاجة تأكيد من صاحب المحل. الكتالوج مسودة لحد ما الأسعار النهائية والتوفر يتظبطوا.",
+    "order_note": "الأسعار تقديرية، وتتأكد على واتساب قبل التنفيذ."
+  },
+  "categories": [
+    {
+      "id": "disposables",
+      "name": "دسبوزبل",
+      "order": 1
+    },
+    {
+      "id": "pods",
+      "name": "أجهزة بود",
+      "order": 2
+    },
+    {
+      "id": "coils",
+      "name": "كويلات",
+      "order": 3
+    },
+    {
+      "id": "salt",
+      "name": "ليكويد سولت",
+      "order": 4
+    },
+    {
+      "id": "freebase",
+      "name": "ليكويد",
+      "order": 5
+    },
+    {
+      "id": "accessories",
+      "name": "بطاريات",
+      "order": 6
+    }
+  ],
+  "products": [
+    {
+      "id": "geek-bar-40k",
+      "name": "Geek Bar 40K",
+      "brand": "Geek Bar",
+      "category": "disposables",
+      "type": "دسبوزبل",
+      "description": "دسبوزبل جاهز للاستخدام، 40,000 سحبة، نيكوتين 5 mg. عشر نكهات متاحة.",
+      "price_market": 650.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": 40000,
+      "nicotine": "5 mg",
+      "volume_ml": null,
+      "options": {
+        "flavors": [
+          "خوخ ساقع",
+          "نعناع ميامي",
+          "عنب ساقع",
+          "برتقال باشون فروت",
+          "ايس كريم فراولة",
+          "فراولة مانجو",
+          "توفي قهوة",
+          "أناناس ساقع",
+          "قهوة لاتيه",
+          "مانجو مكسيكي"
+        ],
+        "sizes": [],
+        "strengths": [],
+        "colors": []
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "el-clan.com",
+        "url": "https://el-clan.com/products/geek-bar-40k-juicy-peach-ice-disposable-خوخ-ساقع",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "vozol-star-40k",
+      "name": "Vozol Star 40K Super Ice Cool",
+      "brand": "Vozol",
+      "category": "disposables",
+      "type": "دسبوزبل",
+      "description": "دسبوزبل جاهز للاستخدام، 40,000 سحبة، نيكوتين 50 mg سولت.",
+      "price_market": 740.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": 40000,
+      "nicotine": "50 mg (salt)",
+      "volume_ml": null,
+      "options": {
+        "flavors": [
+          "Blueberry Ice",
+          "Strawberry Kiwi",
+          "Strawberry Ice"
+        ],
+        "sizes": [],
+        "strengths": [],
+        "colors": []
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "thevrepublic.com",
+        "url": "https://thevrepublic.com/products/vozol-star-40k-super-ice-cool-blueberry-ice",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "oxbar-panther-x-50k",
+      "name": "OXBAR Panther X 50K",
+      "brand": "OXBAR",
+      "category": "disposables",
+      "type": "دسبوزبل",
+      "description": "دسبوزبل جاهز للاستخدام، 50,000 سحبة، نيكوتين 20 mg. إحدى عشرة نكهة متاحة.",
+      "price_market": 560.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": 50000,
+      "nicotine": "20 mg",
+      "volume_ml": null,
+      "options": {
+        "flavors": [
+          "Pink Ice",
+          "Blue Ice",
+          "Tropica Ice",
+          "Purple Ice",
+          "Strawberry Kiwi Ice",
+          "Peach Ice",
+          "Exotica Ice",
+          "Frozen Remix",
+          "Berries Ice",
+          "Cranberry Grape Ice",
+          "Blueberry Strawberry Dragon Fruit Ice"
+        ],
+        "sizes": [],
+        "strengths": [],
+        "colors": []
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "circlevstore.com",
+        "url": "https://circlevstore.com/products/oxbar-panther-x-50k-disposable",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "crown-bar-alfakher-40k",
+      "name": "Crown Bar Al Fakher Mega Max 40K",
+      "brand": "Crown Bar × Al Fakher",
+      "category": "disposables",
+      "type": "دسبوزبل",
+      "description": "دسبوزبل بنكهات معسل، 40,000 سحبة، نيكوتين 6 mg. تسع نكهات متاحة.",
+      "price_market": 700.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": 40000,
+      "nicotine": "6 mg",
+      "volume_ml": null,
+      "options": {
+        "flavors": [
+          "Two Apple",
+          "Grape",
+          "Magic Love",
+          "Strawberry Punch",
+          "Gum Mint",
+          "Lush Ice",
+          "Grape Mint",
+          "Cool Mango",
+          "Peach Ice"
+        ],
+        "sizes": [],
+        "strengths": [],
+        "colors": []
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "circlevstore.com",
+        "url": "https://circlevstore.com/products/crown-bar-al-fakher-mega-max-40k-puff-disposable",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "tugboat-royal-pro-40k",
+      "name": "Tugboat Royal Pro 40K",
+      "brand": "Tugboat",
+      "category": "disposables",
+      "type": "دسبوزبل",
+      "description": "دسبوزبل جاهز للاستخدام، 40,000 سحبة، نيكوتين 3 mg. سبعة عشر نكهة متاحة.",
+      "price_market": 525.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": 40000,
+      "nicotine": "3 mg",
+      "volume_ml": null,
+      "options": {
+        "flavors": [
+          "Peach Ice",
+          "Cool Mint",
+          "Watermelon Pineapple",
+          "Shaikh Many",
+          "Grape Mint",
+          "Crazy Berry",
+          "Strawberry Kiwi",
+          "Blueberry Gum",
+          "Shisha Double Apple",
+          "Watermelon Ice",
+          "Blue Mist",
+          "Strawberry Watermelon",
+          "Cola Ice",
+          "Mango Ice",
+          "Strawberry Ice",
+          "Gum Mint Ice",
+          "Lemon Mint Ice"
+        ],
+        "sizes": [],
+        "strengths": [],
+        "colors": []
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "circlevstore.com",
+        "url": "https://circlevstore.com/products/tugboat-royal-pro-disposable-40k-puffs",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "oukitel-mate-ice-hookah-60k",
+      "name": "OUKITEL Mate Ice Hookah 60K",
+      "brand": "OUKITEL",
+      "category": "disposables",
+      "type": "دسبوزبل",
+      "description": "دسبوزبل بنكهات شيشة، 60,000 سحبة، نيكوتين 3 mg.",
+      "price_market": 745.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": 60000,
+      "nicotine": "3 mg",
+      "volume_ml": null,
+      "options": {
+        "flavors": [
+          "3mg"
+        ],
+        "sizes": [],
+        "strengths": [],
+        "colors": []
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "thevrepublic.com",
+        "url": "https://thevrepublic.com/products/oukitel-mate-ice-hookah-60k-puffs-kiwi-strawberry",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "oukitel-turbo-50k",
+      "name": "OUKITEL Turbo 50K",
+      "brand": "OUKITEL",
+      "category": "disposables",
+      "type": "دسبوزبل",
+      "description": "دسبوزبل 50,000 سحبة، نيكوتين 20 mg أو 50 mg (Double Hit).",
+      "price_market": 620.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": 50000,
+      "nicotine": "20 mg / 50 mg",
+      "volume_ml": null,
+      "options": {
+        "flavors": [],
+        "sizes": [],
+        "strengths": [
+          "20 mg",
+          "50 mg"
+        ],
+        "colors": []
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "thevrepublic.com",
+        "url": "https://thevrepublic.com/products/oukitel-turbo-50k-puffs-mango-pineapple",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "zen-flow-20k",
+      "name": "ZEN Flow 20K",
+      "brand": "ZEN",
+      "category": "disposables",
+      "type": "دسبوزبل",
+      "description": "دسبوزبل جاهز للاستخدام، 20,000 سحبة، نيكوتين 20 mg.",
+      "price_market": 540.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": 20000,
+      "nicotine": "20 mg",
+      "volume_ml": null,
+      "options": {
+        "flavors": [
+          "20mg"
+        ],
+        "sizes": [],
+        "strengths": [],
+        "colors": []
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "thevrepublic.com",
+        "url": "https://thevrepublic.com/products/zen-flow-20k-puffs-double-apple",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "mazaya-cloud-aura-50k",
+      "name": "MAZAYA Cloud Aura 50K DL",
+      "brand": "MAZAYA",
+      "category": "disposables",
+      "type": "دسبوزبل",
+      "description": "دسبوزبل سحبة مباشرة (DL)، 50,000 سحبة، نيكوتين 6 mg.",
+      "price_market": 745.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": 50000,
+      "nicotine": "6 mg",
+      "volume_ml": null,
+      "options": {
+        "flavors": [
+          "6mg"
+        ],
+        "sizes": [],
+        "strengths": [],
+        "colors": []
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "thevrepublic.com",
+        "url": "https://thevrepublic.com/products/mazaya-50k-cloud-aura-dl-passion-fruit-mint-candy",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "uwell-caliburn-air",
+      "name": "Uwell Caliburn Air",
+      "brand": "Uwell",
+      "category": "pods",
+      "type": "جهاز بود",
+      "description": "جهاز بود قابل لإعادة التعبئة — أربعة ألوان متاحة.",
+      "price_market": 525.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": null,
+      "nicotine": null,
+      "volume_ml": null,
+      "options": {
+        "flavors": [],
+        "sizes": [],
+        "strengths": [],
+        "colors": [
+          "Mystic Black",
+          "Thunder",
+          "Graffiti Purple",
+          "The Original Me"
+        ]
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "thevrepublic.com",
+        "url": "https://thevrepublic.com/products/uwell-caliburn-air-special-edition-1",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "uwell-caliburn-g5-pro",
+      "name": "Uwell Caliburn G5 Pro",
+      "brand": "Uwell",
+      "category": "pods",
+      "type": "جهاز بود",
+      "description": "جهاز بود قابل لإعادة التعبئة — خمسة ألوان متاحة.",
+      "price_market": 1445.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": null,
+      "nicotine": null,
+      "volume_ml": null,
+      "options": {
+        "flavors": [],
+        "sizes": [],
+        "strengths": [],
+        "colors": [
+          "Green Wild",
+          "Pink Lake",
+          "Gray Leather",
+          "Black Leather",
+          "Orange Shore"
+        ]
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "thevrepublic.com",
+        "url": "https://thevrepublic.com/products/uwell-caliburn-g5-pro",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "aspire-pixo-max",
+      "name": "Aspire Pixo MAX",
+      "brand": "Aspire",
+      "category": "pods",
+      "type": "جهاز بود",
+      "description": "جهاز بود قابل لإعادة التعبئة — خمسة ألوان متاحة.",
+      "price_market": 1160.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": null,
+      "nicotine": null,
+      "volume_ml": null,
+      "options": {
+        "flavors": [],
+        "sizes": [],
+        "strengths": [],
+        "colors": [
+          "White Glow",
+          "Speedy Black",
+          "Carbon Black",
+          "Brushed Silver",
+          "Glory Black"
+        ]
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "circlevstore.com",
+        "url": "https://circlevstore.com/products/aspire-pixo-max-pod",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "vaporesso-armour-g2",
+      "name": "Vaporesso Armour G2 Pod Mod",
+      "brand": "Vaporesso",
+      "category": "pods",
+      "type": "جهاز بود",
+      "description": "جهاز بود مود قابل لإعادة التعبئة — لونان متاحان.",
+      "price_market": 1950.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": null,
+      "nicotine": null,
+      "volume_ml": null,
+      "options": {
+        "flavors": [],
+        "sizes": [],
+        "strengths": [],
+        "colors": [
+          "Racing Brown",
+          "Silk Silver"
+        ]
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "thevrepublic.com",
+        "url": "https://thevrepublic.com/products/vaporesso-armour-g2-pod-mod",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "voopoo-pnp-x-coils",
+      "name": "Voopoo PnP X Coils",
+      "brand": "Voopoo",
+      "category": "coils",
+      "type": "كويل",
+      "description": "كويلات بديلة — خمس مقاومات متاحة.",
+      "price_market": 150.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": null,
+      "nicotine": null,
+      "volume_ml": null,
+      "options": {
+        "flavors": [],
+        "sizes": [
+          "PNP X 0.15Ω",
+          "PNP X 0.2Ω",
+          "PNP X 0.3Ω",
+          "PNP X 0.6Ω",
+          "PNP X 0.8Ω"
+        ],
+        "strengths": [],
+        "colors": []
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "thevrepublic.com",
+        "url": "https://thevrepublic.com/products/voopoo-pnp-x-coils",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "voopoo-pnp-coils",
+      "name": "Voopoo PnP Coils",
+      "brand": "Voopoo",
+      "category": "coils",
+      "type": "كويل",
+      "description": "كويلات بديلة — ست مقاومات متاحة.",
+      "price_market": 150.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": null,
+      "nicotine": null,
+      "volume_ml": null,
+      "options": {
+        "flavors": [],
+        "sizes": [
+          "PNP-TW15 (0.15Ω)",
+          "PNP-TW20 (0.2Ω)",
+          "PNP-TW30 (0.3Ω)",
+          "PNP-VM4 (0.6Ω)",
+          "PNP-TM2 (0.8Ω)",
+          "PNP-VM2 (1.2Ω)"
+        ],
+        "strengths": [],
+        "colors": []
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "thevrepublic.com",
+        "url": "https://thevrepublic.com/products/voopoo-pnp-coils",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "vs-super-ice-salt-dragon",
+      "name": "VS Super Ice Salt — Dragon Fruit Banana Cherry",
+      "brand": "VS",
+      "category": "salt",
+      "type": "ليكويد سولت",
+      "description": "ليكويد سولت 30 مل — نيكوتين 30 mg أو 50 mg.",
+      "price_market": 225.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": null,
+      "nicotine": null,
+      "volume_ml": null,
+      "options": {
+        "flavors": [],
+        "sizes": [
+          "30 ml"
+        ],
+        "strengths": [
+          "30 mg",
+          "50 mg"
+        ],
+        "colors": []
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "circlevstore.com",
+        "url": "https://circlevstore.com/products/vs-dragon-fruit-banana-cherry-super-ice-salt",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "vs-super-ice-salt-berry",
+      "name": "VS Super Ice Salt — Berry Pomegranate",
+      "brand": "VS",
+      "category": "salt",
+      "type": "ليكويد سولت",
+      "description": "ليكويد سولت 30 مل — نيكوتين 30 mg أو 50 mg.",
+      "price_market": 225.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": null,
+      "nicotine": null,
+      "volume_ml": null,
+      "options": {
+        "flavors": [],
+        "sizes": [
+          "30 ml"
+        ],
+        "strengths": [
+          "30 mg",
+          "50 mg"
+        ],
+        "colors": []
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "circlevstore.com",
+        "url": "https://circlevstore.com/products/vs-pomegranate-berry-super-ice-salt",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "uwell-saltnic-peach-mango-ice",
+      "name": "Uwell SaltNic — Peach Mango Ice",
+      "brand": "Uwell",
+      "category": "salt",
+      "type": "ليكويد سولت",
+      "description": "ليكويد سولت 30 مل — نيكوتين 50 mg.",
+      "price_market": 300.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": null,
+      "nicotine": "50 mg",
+      "volume_ml": null,
+      "options": {
+        "flavors": [],
+        "sizes": [
+          "30 ml"
+        ],
+        "strengths": [],
+        "colors": []
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "el-clan.com",
+        "url": "https://el-clan.com/products/uwell-saltnic-peach-mango-ice",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "squeez-guava-kiwi-passion",
+      "name": "SQUEEZ Guava Kiwi Passion — Salt",
+      "brand": "SQUEEZ",
+      "category": "salt",
+      "type": "ليكويد سولت",
+      "description": "ليكويد سولت 30 مل — نيكوتين 60 mg.",
+      "price_market": 235.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": null,
+      "nicotine": "60 mg",
+      "volume_ml": null,
+      "options": {
+        "flavors": [],
+        "sizes": [
+          "30 ml"
+        ],
+        "strengths": [
+          "60 mg"
+        ],
+        "colors": []
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "thevrepublic.com",
+        "url": "https://thevrepublic.com/products/squeez-guava-kiwi-passion-30ml-salt",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "black-panther-remix-pistachio-salt",
+      "name": "Black Panther Remix — Pistachio (Salt)",
+      "brand": "Black Panther",
+      "category": "salt",
+      "type": "ليكويد سولت",
+      "description": "ليكويد سولت 30 مل — نيكوتين 30 mg أو 50 mg.",
+      "price_market": 450.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": null,
+      "nicotine": null,
+      "volume_ml": null,
+      "options": {
+        "flavors": [],
+        "sizes": [
+          "30 ml"
+        ],
+        "strengths": [
+          "30 mg",
+          "50 mg"
+        ],
+        "colors": []
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "circlevstore.com",
+        "url": "https://circlevstore.com/products/black-panther-remix-pistachio-salt",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "blue-panther-super-ice-salt",
+      "name": "Blue Panther Super Ice — Salt",
+      "brand": "Black Panther",
+      "category": "salt",
+      "type": "ليكويد سولت",
+      "description": "ليكويد سولت 30 مل — نيكوتين 30 mg أو 50 mg.",
+      "price_market": 475.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": null,
+      "nicotine": null,
+      "volume_ml": null,
+      "options": {
+        "flavors": [],
+        "sizes": [
+          "30 ml"
+        ],
+        "strengths": [
+          "30 mg",
+          "50 mg"
+        ],
+        "colors": []
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "circlevstore.com",
+        "url": "https://circlevstore.com/products/blue-panther-super-ice-salt",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "nasty-super-cool-mango-lassi",
+      "name": "Nasty Super Cool — Mango Lassi Ice",
+      "brand": "Nasty",
+      "category": "freebase",
+      "type": "ليكويد",
+      "description": "ليكويد 60 مل — نيكوتين 3 mg (DL).",
+      "price_market": 550.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": null,
+      "nicotine": "3 mg",
+      "volume_ml": null,
+      "options": {
+        "flavors": [],
+        "sizes": [
+          "60 ml"
+        ],
+        "strengths": [
+          "3 mg"
+        ],
+        "colors": []
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "circlevstore.com",
+        "url": "https://circlevstore.com/products/nasty-super-cool-mango-lassi-ice-dl",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "nasty-super-cool-blueberry-ice",
+      "name": "Nasty Super Cool — Blueberry Ice",
+      "brand": "Nasty",
+      "category": "freebase",
+      "type": "ليكويد",
+      "description": "ليكويد 60 مل — نيكوتين 3 mg (DL).",
+      "price_market": 550.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": null,
+      "nicotine": "3 mg",
+      "volume_ml": null,
+      "options": {
+        "flavors": [],
+        "sizes": [
+          "60 ml"
+        ],
+        "strengths": [
+          "3 mg"
+        ],
+        "colors": []
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "circlevstore.com",
+        "url": "https://circlevstore.com/products/nasty-super-cool-blueberry-ice-dl",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "five-pawns-castle-long",
+      "name": "Five Pawns — California Castle Long",
+      "brand": "Five Pawns",
+      "category": "freebase",
+      "type": "ليكويد",
+      "description": "ليكويد 60 مل — نيكوتين 12 mg (MTL).",
+      "price_market": 699.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": null,
+      "nicotine": "12 mg",
+      "volume_ml": null,
+      "options": {
+        "flavors": [],
+        "sizes": [
+          "60 ml"
+        ],
+        "strengths": [
+          "12 mg"
+        ],
+        "colors": []
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "thevrepublic.com",
+        "url": "https://thevrepublic.com/products/five-pawns-california-castle-long-60ml-mtl",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "ripevapes-vct",
+      "name": "Ripevapes VCT",
+      "brand": "Ripevapes",
+      "category": "freebase",
+      "type": "ليكويد",
+      "description": "ليكويد 50 مل — نيكوتين 12 mg أو 18 mg (MTL).",
+      "price_market": 525.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": null,
+      "nicotine": null,
+      "volume_ml": null,
+      "options": {
+        "flavors": [],
+        "sizes": [
+          "50 ml"
+        ],
+        "strengths": [
+          "12 mg",
+          "18 mg"
+        ],
+        "colors": []
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "circlevstore.com",
+        "url": "https://circlevstore.com/products/ripevapes-vct-50-ml-mtl",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "black-panther-2-bold-mtl",
+      "name": "Black Panther 2.0 Bold (MTL)",
+      "brand": "Black Panther",
+      "category": "freebase",
+      "type": "ليكويد",
+      "description": "ليكويد 60 مل — نيكوتين 12 mg أو 18 mg (MTL).",
+      "price_market": 500.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": null,
+      "nicotine": null,
+      "volume_ml": null,
+      "options": {
+        "flavors": [],
+        "sizes": [
+          "60 ml"
+        ],
+        "strengths": [
+          "12 mg",
+          "18 mg"
+        ],
+        "colors": []
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "circlevstore.com",
+        "url": "https://circlevstore.com/products/black-panther-2-0-bold-mtl",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "frozen-fruit-monster-double-mango",
+      "name": "Frozen Fruit Monster — Double Mango Ice",
+      "brand": "Fruit Monster",
+      "category": "freebase",
+      "type": "ليكويد",
+      "description": "ليكويد 100 مل — نيكوتين 3 mg (DL).",
+      "price_market": 899.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": null,
+      "nicotine": "3 mg",
+      "volume_ml": null,
+      "options": {
+        "flavors": [],
+        "sizes": [
+          "100 ml"
+        ],
+        "strengths": [
+          "3 mg"
+        ],
+        "colors": []
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "thevrepublic.com",
+        "url": "https://thevrepublic.com/products/frozen-fruit-monster-double-mango-ice-100ml-dl",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "sony-vtc6-18650",
+      "name": "Sony VTC6 18650 — 3000mAh",
+      "brand": "Sony",
+      "category": "accessories",
+      "type": "بطارية",
+      "description": "بطارية 18650 قابلة للشحن، 3000mAh، 15A. القطعة قطعة واحدة.",
+      "price_market": 650.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": null,
+      "nicotine": null,
+      "volume_ml": null,
+      "options": {
+        "flavors": [],
+        "sizes": [],
+        "strengths": [],
+        "colors": []
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "thevrepublic.com",
+        "url": "https://thevrepublic.com/products/sony-vtc6-18650-3000mah-15a-rechargeable-lithium-battery-1-pcs",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "imren-21700",
+      "name": "Imren 21700 — 4000mAh",
+      "brand": "Imren",
+      "category": "accessories",
+      "type": "بطارية",
+      "description": "بطارية 21700 قابلة للشحن، 4000mAh. القطعة قطعة واحدة.",
+      "price_market": 485.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": null,
+      "nicotine": null,
+      "volume_ml": null,
+      "options": {
+        "flavors": [],
+        "sizes": [],
+        "strengths": [],
+        "colors": []
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "thevrepublic.com",
+        "url": "https://thevrepublic.com/products/imren-21700-4000mah-rechargeable-lithium-battery-1-pcs",
+        "checked_at": "2026-12-31"
+      }
+    },
+    {
+      "id": "sotto-18650",
+      "name": "Sotto 18650 — 3000mAh",
+      "brand": "Sotto",
+      "category": "accessories",
+      "type": "بطارية",
+      "description": "بطارية 18650 قابلة للشحن، 3000mAh، 50A. القطعة قطعة واحدة.",
+      "price_market": 375.0,
+      "price_final": null,
+      "price_status": "market_draft",
+      "puffs": null,
+      "nicotine": null,
+      "volume_ml": null,
+      "options": {
+        "flavors": [],
+        "sizes": [],
+        "strengths": [],
+        "colors": []
+      },
+      "images": [],
+      "image_status": "placeholder",
+      "available": true,
+      "source": {
+        "shop": "thevrepublic.com",
+        "url": "https://thevrepublic.com/products/sotto-18650-3000mah-50a-rechargeable-lithium-battery-1-pcs",
+        "checked_at": "2026-12-31"
+      }
+    }
+  ]
+}
