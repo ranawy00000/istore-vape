@@ -136,7 +136,7 @@ a{color:inherit}
 .notice b{color:var(--color-warning)}
 
 /* chips */
-.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 12px;scrollbar-width:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px;overflow:visible;padding:2px 0 12px}
 .chips::-webkit-scrollbar{display:none}
 .chip{white-space:nowrap;padding:8px 14px;border-radius:999px;background:var(--color-surface);border:1px solid var(--color-border);color:var(--color-text);font:inherit;font-size:13.5px;cursor:pointer}
 .chip[aria-pressed="true"]{background:var(--color-primary);border-color:var(--color-primary);color:var(--color-on-primary);font-weight:700}
